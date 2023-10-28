@@ -1,4 +1,8 @@
-10/28/2023 1:44 EST
+10/28/2023 1:45 AM EST
+Fixed
+- Missing Quest chapters are now in the Server / Was Hidden for some reason or was not Exported correctly.
+
+10/28/2023 1:21 AM EST
 Fixed
 - Eye of ender for end portal frame not wanting to be placed or interacted
   - Replaced with Portal Painting to interact with
